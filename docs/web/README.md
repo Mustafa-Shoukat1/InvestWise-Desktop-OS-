@@ -62,3 +62,23 @@ pnpm test:watch     # Watch mode
 pnpm test:coverage  # With coverage
 ```
 
+## Troubleshooting
+
+### Common Issues
+
+1. **Port 1420 already in use**
+   ```bash
+   lsof -i :1420
+   kill -9 <PID>
+   ```
+
+2. **Rust backend not starting**
+   - Ensure Rust is installed: `rustc --version`
+   - Check cargo is in PATH: `which cargo`
+
+3. **Dependencies issues**
+   ```bash
+   rm -rf node_modules pnpm-lock.yaml
+   pnpm install
+   ```
+
