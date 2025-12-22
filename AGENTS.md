@@ -265,3 +265,19 @@ via the provided scripts.
   Use fakes/mocks for external deps.
 - Docs & cleanup: add Rustdoc where it clarifies intent; remove dead code during
   refactors.
+
+---
+
+## Quick Reference Commands
+
+| Task | Command |
+|------|---------|
+| Install dependencies | `pnpm install` |
+| Frontend dev | `pnpm dev` |
+| Full web mode | `pnpm run dev:web` |
+| Run tests | `pnpm test` |
+| Build project | `pnpm build` |
+| Type check | `pnpm type-check` |
+| Lint code | `pnpm lint` |
+| Format code | `pnpm format` |
+
