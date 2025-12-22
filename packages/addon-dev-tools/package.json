@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "commander": "^14.0.0",
-    "express": "^4.21.2",
+    "express": "^5.2.1",
     "cors": "^2.8.5",
     "chokidar": "^4.0.3"
   },
