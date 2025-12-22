@@ -1,4 +1,4 @@
-# AGENTS.md
+# Development Guide
 
 This guide equips AI coding agents (and humans) to work effectively in this
 repository. It summarizes architecture, key entry points, run targets, code
