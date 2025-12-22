@@ -82,3 +82,22 @@ pnpm test:coverage  # With coverage
    pnpm install
    ```
 
+## Architecture Overview
+
+The project follows a clean architecture with:
+
+- **Frontend**: React + Vite + Tailwind CSS
+- **Backend**: Rust with Axum (web) / Tauri (desktop)
+- **Database**: SQLite (local storage)
+- **State Management**: TanStack Query
+
+### Key Directories
+
+| Directory | Purpose |
+|-----------|---------|
+| `src/` | Frontend React application |
+| `src-core/` | Rust business logic |
+| `src-server/` | Axum HTTP server |
+| `src-tauri/` | Tauri desktop app |
+| `packages/` | Shared packages |
+
