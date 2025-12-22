@@ -47,3 +47,18 @@ pnpm run dev:web
 pnpm test
 ```
 
+## Testing
+
+The project uses Vitest for unit testing. All tests should pass before committing.
+
+### Test Files Location
+- Frontend tests: `src/**/*.test.ts`
+- Test utilities: `src/test/`
+
+### Running Tests
+```bash
+pnpm test           # Run tests once
+pnpm test:watch     # Watch mode
+pnpm test:coverage  # With coverage
+```
+
