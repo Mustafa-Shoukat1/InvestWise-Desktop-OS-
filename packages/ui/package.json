@@ -91,7 +91,7 @@
     "embla-carousel-react": "^8.6.0",
     "lucide-react": "^0.544.0",
     "motion": "^12.23.15",
-    "react-aria-components": "^1.12.2",
+    "react-aria-components": "^1.14.0",
     "react-day-picker": "^9.10.0",
     "react-dropzone": "^14.3.8",
     "react-hook-form": "^7.62.0",
