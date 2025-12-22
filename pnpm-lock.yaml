@@ -27,8 +27,8 @@ importers:
         specifier: ^4.1.17
         version: 4.1.17(vite@7.1.5(@types/node@24.5.1)(jiti@2.6.1)(lightningcss@1.30.2))
       '@tanstack/react-query':
-        specifier: ^5.90.9
-        version: 5.90.9(react@19.1.1)
+        specifier: ^5.90.12
+        version: 5.90.12(react@19.1.1)
       '@tanstack/react-table':
         specifier: ^8.21.3
         version: 8.21.3(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
@@ -208,8 +208,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/ui
       '@tanstack/react-query':
-        specifier: ^5.90.5
-        version: 5.90.5(react@19.1.1)
+        specifier: ^5.90.12
+        version: 5.90.12(react@19.1.1)
       react:
         specifier: ^19.1.1
         version: 19.1.1
@@ -251,8 +251,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/ui
       '@tanstack/react-query':
-        specifier: ^5.90.5
-        version: 5.90.5(react@19.1.1)
+        specifier: ^5.90.12
+        version: 5.90.12(react@19.1.1)
       react:
         specifier: ^19.1.1
         version: 19.1.1
@@ -294,8 +294,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/ui
       '@tanstack/react-query':
-        specifier: ^5.90.5
-        version: 5.90.5(react@19.1.1)
+        specifier: ^5.90.12
+        version: 5.90.12(react@19.1.1)
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -449,8 +449,8 @@ importers:
         specifier: ^1.2.8
         version: 1.2.8(@types/react-dom@19.1.9(@types/react@19.1.13))(@types/react@19.1.13)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
       '@tanstack/react-query':
-        specifier: ^5.90.5
-        version: 5.90.5(react@19.1.1)
+        specifier: ^5.90.12
+        version: 5.90.12(react@19.1.1)
       '@tanstack/react-table':
         specifier: ^8.21.3
         version: 8.21.3(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
@@ -2746,19 +2746,11 @@ packages:
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0
 
-  '@tanstack/query-core@5.90.5':
-    resolution: {integrity: sha512-wLamYp7FaDq6ZnNehypKI5fNvxHPfTYylE0m/ZpuuzJfJqhR5Pxg9gvGBHZx4n7J+V5Rg5mZxHHTlv25Zt5u+w==}
+  '@tanstack/query-core@5.90.12':
+    resolution: {integrity: sha512-T1/8t5DhV/SisWjDnaiU2drl6ySvsHj1bHBCWNXd+/T+Hh1cf6JodyEYMd5sgwm+b/mETT4EV3H+zCVczCU5hg==}
 
-  '@tanstack/query-core@5.90.9':
-    resolution: {integrity: sha512-UFOCQzi6pRGeVTVlPNwNdnAvT35zugcIydqjvFUzG62dvz2iVjElmNp/hJkUoM5eqbUPfSU/GJIr/wbvD8bTUw==}
-
-  '@tanstack/react-query@5.90.5':
-    resolution: {integrity: sha512-pN+8UWpxZkEJ/Rnnj2v2Sxpx1WFlaa9L6a4UO89p6tTQbeo+m0MS8oYDjbggrR8QcTyjKoYWKS3xJQGr3ExT8Q==}
-    peerDependencies:
-      react: ^18 || ^19
-
-  '@tanstack/react-query@5.90.9':
-    resolution: {integrity: sha512-Zke2AaXiaSfnG8jqPZR52m8SsclKT2d9//AgE/QIzyNvbpj/Q2ln+FsZjb1j69bJZUouBvX2tg9PHirkTm8arw==}
+  '@tanstack/react-query@5.90.12':
+    resolution: {integrity: sha512-graRZspg7EoEaw0a8faiUASCyJrqjKPdqJ9EwuDRUF9mEYJ1YPczI9H+/agJ0mOJkPCJDk0lsz5QTrLZ/jQ2rg==}
     peerDependencies:
       react: ^18 || ^19
 
@@ -8574,18 +8566,11 @@ snapshots:
       - supports-color
       - typescript
 
-  '@tanstack/query-core@5.90.5': {}
+  '@tanstack/query-core@5.90.12': {}
 
-  '@tanstack/query-core@5.90.9': {}
-
-  '@tanstack/react-query@5.90.5(react@19.1.1)':
+  '@tanstack/react-query@5.90.12(react@19.1.1)':
     dependencies:
-      '@tanstack/query-core': 5.90.5
-      react: 19.1.1
-
-  '@tanstack/react-query@5.90.9(react@19.1.1)':
-    dependencies:
-      '@tanstack/query-core': 5.90.9
+      '@tanstack/query-core': 5.90.12
       react: 19.1.1
 
   '@tanstack/react-table@8.21.3(react-dom@19.1.1(react@19.1.1))(react@19.1.1)':
