@@ -4,6 +4,10 @@ A modern, privacy-focused desktop investment portfolio tracker with local data s
 
 ![Screenshot](public/screenshot.webp)
 
+## What is InvestWise?
+
+Think of InvestWise as your personal financial diary that lives only on your computer. If you have stocks, mutual funds, ETFs, or any investments scattered across different brokers, this app helps you see everything in one place. You can track how much money you've made (or lost), see pretty charts of your progress, and plan your financial goals - all without sending your sensitive financial data to any company's servers. It's like having a smart spreadsheet that actually understands investments, but way easier to use and completely private.
+
 ## Overview
 
 InvestWise is a beautiful and functional investment tracking application that keeps all your financial data local. No subscriptions, no cloud dependencies - just a powerful tool for managing your wealth.
