@@ -40,7 +40,7 @@
     "@types/react-dom": "^19.1.1",
     "rollup-plugin-external-globals": "^0.13.0",
     "tailwindcss": "^4.1.13",
-    "typescript": "^5.9.2",
+    "typescript": "^5.9.3",
     "vite": "^7.1.5"
   },
   "files": [
