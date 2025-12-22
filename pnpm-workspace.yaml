@@ -1,0 +1,8 @@
+packages:
+  - packages/*
+  - addons/*
+
+ignoredBuiltDependencies:
+  - "@tailwindcss/oxide"
+  - esbuild
+  - msw
