@@ -31,7 +31,7 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "@tanstack/react-query": "^5.90.5",
+    "@tanstack/react-query": "^5.90.12",
     "@investwise/addon-sdk": "workspace:*",
     "@investwise/ui": "workspace:*",
     "clsx": "^2.1.1",
