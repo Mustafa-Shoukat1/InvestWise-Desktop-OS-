@@ -45,7 +45,7 @@
     "@vitejs/plugin-react": "^5.0.2",
     "@investwise/addon-dev-tools": "workspace:*",
     "rollup-plugin-external-globals": "^0.13.0",
-    "tailwindcss": "^4.1.13",
+    "tailwindcss": "^4.1.18",
     "typescript": "^5.9.2",
     "vite": "^7.1.5"
   },
