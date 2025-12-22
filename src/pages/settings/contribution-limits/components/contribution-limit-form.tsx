@@ -22,11 +22,11 @@ import {
   FormDescription,
   DatePickerInput,
   Input,
-} from "@wealthfolio/ui";
+} from "@investwise/ui";
 
 import { newContributionLimitSchema } from "@/lib/schemas";
 import { useContributionLimitMutations } from "../use-contribution-limit-mutations";
-import { MoneyInput } from "@wealthfolio/ui";
+import { MoneyInput } from "@investwise/ui";
 
 type NewContributionLimit = z.infer<typeof newContributionLimitSchema>;
 

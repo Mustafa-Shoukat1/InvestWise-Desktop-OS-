@@ -61,9 +61,9 @@ export default function AboutSettingsPage() {
 
       <Card>
         <CardHeader className="flex flex-row items-center gap-4">
-          <img src="/logo.svg" alt="Wealthfolio logo" className="h-12 w-12 rounded-md shadow" />
+          <img src="/logo.svg" alt="InvestWise logo" className="h-12 w-12 rounded-md shadow" />
           <div className="flex flex-col">
-            <CardTitle className="text-xl">Wealthfolio</CardTitle>
+            <CardTitle className="text-xl">InvestWise</CardTitle>
             <CardDescription>Version {version || "N/A"}</CardDescription>
           </div>
         </CardHeader>
@@ -85,7 +85,7 @@ export default function AboutSettingsPage() {
                 size="sm"
                 className="inline-flex items-center gap-2"
               >
-                <a href="https://wealthfolio.app" target="_blank" rel="noreferrer noopener">
+                <a href="https://investwise.app" target="_blank" rel="noreferrer noopener">
                   <Icons.Globe className="h-4 w-4" />
                   Website
                 </a>
@@ -97,7 +97,7 @@ export default function AboutSettingsPage() {
                 className="inline-flex items-center gap-2"
               >
                 <a
-                  href="https://wealthfolio.app/docs/introduction/"
+                  href="https://investwise.app/docs/introduction/"
                   target="_blank"
                   rel="noreferrer noopener"
                 >
@@ -112,7 +112,7 @@ export default function AboutSettingsPage() {
                 className="inline-flex items-center gap-2"
               >
                 <a
-                  href="https://github.com/afadil/wealthfolio"
+                  href="https://github.com/afadil/investwise"
                   target="_blank"
                   rel="noreferrer noopener"
                 >
@@ -175,7 +175,7 @@ export default function AboutSettingsPage() {
           <div className="space-y-4">
             <p className="text-muted-foreground text-sm">
               Have questions or found a bug? Please email us at{" "}
-              <span className="font-mono font-semibold select-all">wealthfolio@teymz.com</span>
+              <span className="font-mono font-semibold select-all">investwise@teymz.com</span>
             </p>
             <div className="flex flex-wrap items-center gap-2">
               <Button
@@ -184,7 +184,7 @@ export default function AboutSettingsPage() {
                 size="sm"
                 className="inline-flex items-center gap-2"
               >
-                <a href="mailto:wealthfolio@teymz.com">
+                <a href="mailto:investwise@teymz.com">
                   <Icons.ExternalLink className="h-4 w-4" />
                   Email Us
                 </a>
@@ -196,7 +196,7 @@ export default function AboutSettingsPage() {
                 className="inline-flex items-center gap-2"
               >
                 <a
-                  href="https://github.com/afadil/wealthfolio/issues"
+                  href="https://github.com/afadil/investwise/issues"
                   target="_blank"
                   rel="noreferrer noopener"
                 >
@@ -210,7 +210,7 @@ export default function AboutSettingsPage() {
 
             <p className="text-muted-foreground text-sm">
               <a
-                href="https://wealthfolio.app/legal/privacy-policy"
+                href="https://investwise.app/legal/privacy-policy"
                 target="_blank"
                 rel="noreferrer noopener"
                 className="hover:text-foreground underline underline-offset-4"
@@ -219,7 +219,7 @@ export default function AboutSettingsPage() {
               </a>
               <span className="mx-2">•</span>
               <a
-                href="https://wealthfolio.app/legal/terms-of-use"
+                href="https://investwise.app/legal/terms-of-use"
                 target="_blank"
                 rel="noreferrer noopener"
                 className="hover:text-foreground underline underline-offset-4"
@@ -228,7 +228,7 @@ export default function AboutSettingsPage() {
               </a>
               <span className="mx-2">•</span>
               <a
-                href="https://wealthfolio.app"
+                href="https://investwise.app"
                 target="_blank"
                 rel="noreferrer noopener"
                 className="hover:text-foreground underline underline-offset-4"

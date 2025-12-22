@@ -7,11 +7,11 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import { Lot } from "@/lib/types";
-import { formatAmount } from "@wealthfolio/ui";
+import { formatAmount } from "@investwise/ui";
 import { formatDate } from "@/lib/utils";
 import { Card, CardContent } from "@/components/ui/card";
-import { GainAmount } from "@wealthfolio/ui";
-import { GainPercent } from "@wealthfolio/ui";
+import { GainAmount } from "@investwise/ui";
+import { GainPercent } from "@investwise/ui";
 
 interface AssetLotsTableProps {
   lots: Lot[];

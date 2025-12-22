@@ -1,4 +1,4 @@
-# Contributing to InvestWise/Wealthfolio
+# Contributing to InvestWise/InvestWise
 
 Thank you for your interest in contributing!
 

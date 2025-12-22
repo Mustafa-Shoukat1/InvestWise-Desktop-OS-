@@ -2,9 +2,9 @@ import React from "react";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { formatPercent } from "@wealthfolio/ui";
-import { AmountDisplay } from "@wealthfolio/ui";
-import { QuantityDisplay } from "@wealthfolio/ui";
+import { formatPercent } from "@investwise/ui";
+import { AmountDisplay } from "@investwise/ui";
+import { QuantityDisplay } from "@investwise/ui";
 import { useBalancePrivacy } from "@/hooks/use-balance-privacy";
 
 interface AssetDetail {

@@ -74,7 +74,7 @@ InvestWise features a powerful addon system for extending functionality:
 
 ```bash
 # Create a new addon
-npx @wealthfolio/addon-dev-tools create my-addon
+npx @investwise/addon-dev-tools create my-addon
 cd my-addon
 npm install
 

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Avatar, AvatarImage, AvatarFallback } from '@wealthfolio/ui';
+import { Avatar, AvatarImage, AvatarFallback } from '@investwise/ui';
 
 interface TickerAvatarProps {
   symbol: string;

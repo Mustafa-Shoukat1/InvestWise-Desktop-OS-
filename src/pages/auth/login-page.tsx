@@ -9,7 +9,7 @@ import {
   CardHeader,
   CardTitle,
   Input,
-} from "@wealthfolio/ui";
+} from "@investwise/ui";
 import { FormEvent, useState } from "react";
 
 export function LoginPage() {
@@ -37,12 +37,12 @@ export function LoginPage() {
             <div className="flex justify-center">
               <img
                 src="/illustration.png"
-                alt="Wealthfolio logo illustration"
+                alt="InvestWise logo illustration"
                 className="h-16 w-16 sm:h-20 sm:w-20"
               />
             </div>
             <div className="space-y-2">
-              <CardTitle>Wealthfolio</CardTitle>
+              <CardTitle>InvestWise</CardTitle>
               <CardDescription>Your private portfolio tracker.</CardDescription>
             </div>
           </CardHeader>

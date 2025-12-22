@@ -7,7 +7,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { ExchangeRate } from "@/lib/types";
 import { formatDate } from "@/lib/utils";
 import { ColumnDef } from "@tanstack/react-table";
-import { ActionConfirm } from "@wealthfolio/ui";
+import { ActionConfirm } from "@investwise/ui";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { AddExchangeRateForm } from "./add-exchange-rate-form";

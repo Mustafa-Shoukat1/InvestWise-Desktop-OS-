@@ -21,7 +21,7 @@ import {
   SheetDescription,
   SheetHeader,
   SheetTitle,
-} from "@wealthfolio/ui";
+} from "@investwise/ui";
 import { useState } from "react";
 import { useFormContext } from "react-hook-form";
 import type { AccountSelectOption } from "../activity-form";

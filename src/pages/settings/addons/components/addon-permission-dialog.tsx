@@ -14,8 +14,8 @@ import type {
   Permission,
   PermissionCategory,
   RiskLevel,
-} from "@wealthfolio/addon-sdk";
-import { AlertFeedback } from "@wealthfolio/ui";
+} from "@investwise/addon-sdk";
+import { AlertFeedback } from "@investwise/ui";
 import { PermissionCategoriesDisplay } from "./permission-categories-display";
 
 interface PermissionDialogProps {

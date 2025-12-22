@@ -5,7 +5,7 @@ import {
   CardTitle,
   EmptyPlaceholder,
   Skeleton,
-} from "@wealthfolio/ui";
+} from "@investwise/ui";
 import { useMemo, useState } from "react";
 import { DonutChart } from "./donut-chart";
 

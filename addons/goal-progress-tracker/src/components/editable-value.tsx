@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Button, Input, Icons } from "@wealthfolio/ui";
+import { Button, Input, Icons } from "@investwise/ui";
 
 // Editable value component using design system
 function EditableValue({

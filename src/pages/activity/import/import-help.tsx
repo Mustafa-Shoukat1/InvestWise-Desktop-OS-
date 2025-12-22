@@ -10,7 +10,7 @@ import {
   SheetHeader,
   SheetTitle,
   SheetTrigger,
-} from "@wealthfolio/ui";
+} from "@investwise/ui";
 
 export function ImportHelpPopover() {
   const { isMobile } = usePlatform();
@@ -114,7 +114,7 @@ export function ImportHelpPopover() {
       <p className="text-xs">
         For more details, see the{" "}
         <a
-          href="https://wealthfolio.app/docs/concepts/activity-types"
+          href="https://investwise.app/docs/concepts/activity-types"
           target="_blank"
           rel="noopener noreferrer"
           className="underline"

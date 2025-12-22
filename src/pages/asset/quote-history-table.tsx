@@ -36,7 +36,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@wealthfolio/ui";
+} from "@investwise/ui";
 
 interface QuoteHistoryTableProps {
   data: Quote[];
