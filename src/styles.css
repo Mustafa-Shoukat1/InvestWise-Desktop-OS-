@@ -522,7 +522,7 @@ body.qr-scan-active .app-shell {
   background: transparent !important;
   background-color: transparent !important;
 }
-body.qr-scan-active .app-shell > ** {
+body.qr-scan-active .app-shell > * {
   background: transparent !important;
 }
 body.qr-scan-active .qr-overlay {
@@ -739,7 +739,8 @@ textarea,
   user-select: text;
 }
 
-* Prevent zoom on double tap */ * {
+/* Prevent zoom on double tap */
+* {
   touch-action: manipulation;
 }
 
