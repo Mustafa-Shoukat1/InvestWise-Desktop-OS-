@@ -62,7 +62,7 @@
     "motion": "^12.23.24",
     "papaparse": "^5.5.3",
     "react": "^19.1.1",
-    "react-day-picker": "^9.10.0",
+    "react-day-picker": "^9.13.0",
     "react-dom": "^19.1.1",
     "react-hook-form": "^7.62.0",
     "react-router-dom": "^7.9.1",
