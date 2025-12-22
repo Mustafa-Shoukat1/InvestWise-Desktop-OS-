@@ -17,6 +17,9 @@ importers:
       '@internationalized/date':
         specifier: ^3.10.0
         version: 3.10.0
+      '@investwise/ui':
+        specifier: workspace:*
+        version: link:packages/ui
       '@number-flow/react':
         specifier: ^0.5.10
         version: 0.5.10(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
@@ -56,9 +59,6 @@ importers:
       '@tauri-apps/plugin-window-state':
         specifier: ~2.4.1
         version: 2.4.1
-      '@wealthfolio/ui':
-        specifier: workspace:*
-        version: link:packages/ui
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -201,19 +201,22 @@ importers:
 
   addons/goal-progress-tracker:
     dependencies:
+      '@investwise/addon-sdk':
+        specifier: workspace:*
+        version: link:../../packages/addon-sdk
+      '@investwise/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
       '@tanstack/react-query':
         specifier: ^5.90.5
         version: 5.90.5(react@19.1.1)
-      '@wealthfolio/addon-sdk':
-        specifier: workspace:*
-        version: link:../../packages/addon-sdk
-      '@wealthfolio/ui':
-        specifier: workspace:*
-        version: link:../../packages/ui
       react:
         specifier: ^19.1.1
         version: 19.1.1
     devDependencies:
+      '@investwise/addon-dev-tools':
+        specifier: workspace:*
+        version: link:../../packages/addon-dev-tools
       '@tailwindcss/vite':
         specifier: ^4.1.13
         version: 4.1.13(vite@7.1.5(@types/node@20.19.13)(jiti@2.6.1)(lightningcss@1.30.2))
@@ -226,9 +229,6 @@ importers:
       '@types/react-dom':
         specifier: ^19.1.1
         version: 19.1.9(@types/react@19.1.12)
-      '@wealthfolio/addon-dev-tools':
-        specifier: workspace:*
-        version: link:../../packages/addon-dev-tools
       rollup-plugin-external-globals:
         specifier: ^0.13.0
         version: 0.13.0(rollup@4.50.2)
@@ -244,19 +244,22 @@ importers:
 
   addons/investment-fees-tracker:
     dependencies:
+      '@investwise/addon-sdk':
+        specifier: workspace:*
+        version: link:../../packages/addon-sdk
+      '@investwise/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
       '@tanstack/react-query':
         specifier: ^5.90.5
         version: 5.90.5(react@19.1.1)
-      '@wealthfolio/addon-sdk':
-        specifier: workspace:*
-        version: link:../../packages/addon-sdk
-      '@wealthfolio/ui':
-        specifier: workspace:*
-        version: link:../../packages/ui
       react:
         specifier: ^19.1.1
         version: 19.1.1
     devDependencies:
+      '@investwise/addon-dev-tools':
+        specifier: workspace:*
+        version: link:../../packages/addon-dev-tools
       '@tailwindcss/vite':
         specifier: ^4.1.13
         version: 4.1.13(vite@7.1.5(@types/node@20.19.13)(jiti@2.6.1)(lightningcss@1.30.2))
@@ -269,9 +272,6 @@ importers:
       '@types/react-dom':
         specifier: ^19.1.1
         version: 19.1.9(@types/react@19.1.12)
-      '@wealthfolio/addon-dev-tools':
-        specifier: workspace:*
-        version: link:../../packages/addon-dev-tools
       rollup-plugin-external-globals:
         specifier: ^0.13.0
         version: 0.13.0(rollup@4.50.2)
@@ -287,15 +287,15 @@ importers:
 
   addons/swingfolio-addon:
     dependencies:
+      '@investwise/addon-sdk':
+        specifier: workspace:*
+        version: link:../../packages/addon-sdk
+      '@investwise/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
       '@tanstack/react-query':
         specifier: ^5.90.5
         version: 5.90.5(react@19.1.1)
-      '@wealthfolio/addon-sdk':
-        specifier: workspace:*
-        version: link:../../packages/addon-sdk
-      '@wealthfolio/ui':
-        specifier: workspace:*
-        version: link:../../packages/ui
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -309,6 +309,9 @@ importers:
         specifier: ^19.1.1
         version: 19.1.1(react@19.1.1)
     devDependencies:
+      '@investwise/addon-dev-tools':
+        specifier: workspace:*
+        version: link:../../packages/addon-dev-tools
       '@tailwindcss/vite':
         specifier: ^4.1.13
         version: 4.1.13(vite@7.1.5(@types/node@20.19.13)(jiti@2.6.1)(lightningcss@1.30.2))
@@ -324,9 +327,6 @@ importers:
       '@vitejs/plugin-react':
         specifier: ^5.0.2
         version: 5.0.2(vite@7.1.5(@types/node@20.19.13)(jiti@2.6.1)(lightningcss@1.30.2))
-      '@wealthfolio/addon-dev-tools':
-        specifier: workspace:*
-        version: link:../../packages/addon-dev-tools
       rollup-plugin-external-globals:
         specifier: ^0.13.0
         version: 0.13.0(rollup@4.50.2)
